@@ -1,0 +1,1 @@
+Lab 2b:In this lab we used vmware to run windows 10. I copied windows into its own folder and then I started vmware and then imported windows into vmware
