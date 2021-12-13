@@ -1,0 +1,1 @@
+In this lab I edited a .ps1 file so that it would take the output of two commands run and put them into a separate text file. The powershell program can be found and run by searching "powershell" in the windows search bar and clicking on windows powershell ise (x86). Execution policies can be set using the Set-ExecutionPolicy command.
